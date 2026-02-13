@@ -2,6 +2,28 @@
 
 Welcome! This repository contains a practical assessment for the **Full Stack Blockchain Engineer** role at DecryptCode INC. Complete the tasks below and submit your solution as instructed in your application.
 
+## 📸 Screenshots
+
+### 🏠 Home Page (Wallet Not Connected)
+![Home Page - Not Connected](screenshots/1.png)
+*Main interface with help guide when wallet is not connected*
+
+### 🔌 Home Page (Wallet Connected)
+![Home Page - Connected](screenshots/2.png)
+*Main interface showing counter and wallet info when connected*
+
+### 📊 Counter Widget
+![Counter Widget](screenshots/3.png)
+*The main counter widget showing current value and controls*
+
+### ✅ Transaction
+![Transaction Success](screenshots/4.png)
+*Success notification after incrementing counter*
+
+### 📚 Deployment
+![Deployment](screenshots/5.png)
+*Successful Deployment on Hardhat Port 31337*
+
 ## Overview
 
 You will build a minimal **decentralized application (dApp)** that includes:
